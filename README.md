@@ -1,4 +1,4 @@
-# 유통기한 임박 품목 화면 (걷는 뼈대 v1.0.0)
+# 유통기한 임박 품목 화면 (v1.0.0)
 
 **완성본 사이트:** https://jinseok-individual.github.io/expiry-view-lab/ (FDE 계정의 완성본 주소입니다)
 
