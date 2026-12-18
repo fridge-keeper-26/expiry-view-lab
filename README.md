@@ -1,4 +1,4 @@
-# 유통기한 임박 품목 화면 (걷는 뼈대 v0.1.0)
+# 유통기한 임박 품목 화면 (걷는 뼈대 v1.0.0)
 
 **완성본 사이트:** https://jinseok-individual.github.io/expiry-view-lab/ (FDE 계정의 완성본 주소입니다)
 
@@ -28,3 +28,8 @@
 - 요구 이슈 35·36·37번의 손 정답 3줄 확인: `node tests/check.js` (손 정답 1·2·3번을 그대로 비교합니다)
 - 요구 정본: https://github.com/fridge-keeper-26/yadok-2026/blob/main/december/requirements.md
 
+## ⑤ 남은 일
+- 예약 실행: 아직 없음 
+- 자동 검사: 아직 없음 
+- 실패 알림: 아직 없음 
+- 마지막 갱신 표시: 아직 없음
